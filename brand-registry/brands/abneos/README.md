@@ -1,28 +1,31 @@
-# Abneos Brand Wiki — current website identity
+# Abneos Brand Wiki — Connected Growth
 
-Status: website theme and Connected Growth logo design approved, 8 December 2026. Standalone production assets pending.
-Owner and approver: Alan Clark. Approval: explicit instruction in this conversation to register the current website identity and finish the Digital Home Slides.
+Approved by Alan Clark, 8 December 2026. Current public brand: **Abneos**. Logo wordmark: **abneos**. No attached tagline.
 
-## Canonical references
-- Website: https://abneos.com/
+## Identity and payments
+Public marketing uses Abneos. Preserve **Alan Clark trading as Abneos Dynamic Marketing** for legal notices, consent, contracts, invoices and payment records. The connected live Stripe account name was checked on 8 December 2026 and matches that wording. No Stripe account, billing, statement descriptor or payment settings were changed by this branding update.
+
+## Approved artwork
+Connected Growth combines Growth Arrow concept 01 with the connector from concept 02. Use the connector in the main logo; the simpler approved arrow-only artwork is used for small favicons. Use exact originals and registered exports. Do not redraw, recolour or substitute another concept.
+
 - [Machine-readable identity](identity-v1.json)
-- [Approved asset registry](../../brands.json)
-- [Historical identity references](../../archive/abneos/2026-12-08-superseded-references.json)
+- [Asset registry](../../brands.json)
+- [Approval](connected-growth-approval-v1.json)
+- [Canonical exports](https://github.com/Abneos/abneos-website/tree/1a93cc48637284624eecf063916199c90383f30b/public/brand/connected-growth-v1)
+- [Source provenance and checksums](https://github.com/Abneos/abneos-website/blob/1a93cc48637284624eecf063916199c90383f30b/public/brand/connected-growth-v1/asset-manifest.json)
 
-## Visual identity
-Use navy #0B1F33, deep teal #076C67, mint #A9DFCD and paper #F7F6F1. Outfit headings, Plus Jakarta Sans body, Georgia occasional editorial emphasis. Use the approved Connected Growth direction for new work after standalone production files are prepared. The existing website header symbol v1 is a legacy reference and must not substitute for the new logo. Its own teal #2DD4BF, blue #38BDF8 and amber #B45309 are distinct from layout colours. Do not recolour it. Preserve the website favicon as a separate existing variant, not a replacement presentation logo.
+The PNG artwork is cropped directly from the owner-approved original review sheets, preserving original backgrounds. SVG files contain embedded raster artwork; they are not editable vector masters. Approved source sheets are retained under brand/source in the website repository. Portraits remain unchanged.
 
-## Brand and Digital Home
-Abneos is Alan Clark's practical digital marketing and technology consultancy serving UK, UAE and international businesses. Explain the customer outcome before the technology. Digital Home connects the website and enquiry journey with brand knowledge, CRM and follow-up, agreed bookings and handovers, and reporting. Social media is core: profiles, content planning, approvals, publishing workflows and performance reporting. Only describe a connection or automation as active when verified for that business. No guaranteed rankings, lead volumes or invented testimonials.
+## Colours and type
+Navy #0B1F33, deep teal #076C67, mint #A9DFCD and paper #F7F6F1. Outfit headings; Plus Jakarta Sans body; Georgia occasional editorial emphasis. These layout colours do not authorise recolouring logo pixels.
 
-## Authority and scope
-This is the visual identity and Digital Home messaging entry within the existing shared brand registry, not a replacement CRM or complete commercial Playbook. Public website copy informs positioning; current owner instructions explicitly include socials. Private operational data remains in Digital Home. This entry does not claim a live database synchronisation.
+## Digital Home and social media
+Abneos is Alan Clark's practical digital marketing and technology consultancy serving UK, UAE and international businesses. Digital Home connects website and enquiry journeys, brand knowledge, CRM and follow-up, agreed bookings and handovers, and reporting. Social media is core: profiles, content planning, approvals, publishing workflows and performance reporting. Describe capabilities as active only after verification for the business. No guaranteed rankings, lead volumes or invented results.
 
-## Approved logo decision
-Alan approved Connected Growth on 8 December 2026: Growth Arrow concept 01 combined with the connector from concept 02. Main logo uses the connector; small favicons may use the simpler arrow-only mark. Navy/deep teal on light backgrounds, mint/white on navy. Lowercase abneos wordmark. [Approval and source checksum](connected-growth-approval-v1.json). Prepare and verify standalone SVG/PNG variants before publishing. Neither older concept is selected. Website and Slides have not yet received the new mark.
+[Existing Digital Home Slides](https://docs.google.com/presentation/d/1NWtLPuX39I22UkNozenNzCiSk_MoCW_bNK80sMbBodc/edit) updated in place with approved artwork, palette and typography; includes the social media customer journey. Workspace subscription and billing were not changed.
 
-## Historical material
-Archive is by reference: preserve original files and their IDs; exclude superseded visual specifications from current creative briefs. Older documents may remain valid for unrelated content. No originals deleted or moved across permission boundaries.
+## Superseded references
+[Historical register](../../archive/abneos/2026-12-08-superseded-references.json). Old guidelines, previous website mark/favicon and unselected concepts remain historical references. Preserve source locations, file IDs and permissions. Exclude superseded visual instructions from new briefs. Legal records and historical invoices are not retroactively rewritten.
 
-## Customer-facing name — approved 8 December 2026
-Use **Abneos** as the customer-facing brand name and **abneos** in the approved logo wordmark. Drop **Dynamic Marketing** from the logo and customer-facing brand lockups. No attached tagline. A separate descriptive sentence may explain the offer where needed. Alan explicitly approved this decision in this conversation. Existing legal/trading-name disclosures, contracts and invoices remain unchanged pending review. This record does not claim website or production asset deployment.
+## Deployment
+Website release [#99](https://github.com/Abneos/abneos-website/pull/99) is live at https://abneos.com/. Protected preview desktop/mobile QA and post-live checks passed: logo, favicon, typography, contact card and retained legal/controller identity. Production commit: f41f4d0d976f4fa5688ba3ff0ee06069fd0261c5. The existing shared registry is authoritative for artwork and naming. This entry does not claim a live Digital Home database synchronisation or that external social profile pictures have been changed.

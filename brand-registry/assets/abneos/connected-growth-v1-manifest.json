@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "brand": "Abneos",
+  "approved_by": "Alan Clark",
+  "approved_at": "2026-12-08",
+  "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+  "assets": [
+    {
+      "path": "public/brand/connected-growth-v1/logo-primary.png",
+      "role": "logo-primary",
+      "width": 1110,
+      "height": 325,
+      "mime": "image/png",
+      "sha256": "a42caf088bdad991cf3849fb0783baad6db7a5b097b1defb326dacc78a3a7b38",
+      "source_crop": {
+        "left": 78,
+        "top": 235,
+        "width": 1110,
+        "height": 325
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/logo-primary.svg",
+      "role": "logo-primary",
+      "width": 1110,
+      "height": 325,
+      "mime": "image/svg+xml",
+      "sha256": "f48323e965093b81bbb89d9d8fc932c92689ef608adf64e54c552afc62c431d9",
+      "source_crop": {
+        "left": 78,
+        "top": 235,
+        "width": 1110,
+        "height": 325
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/logo-stacked.png",
+      "role": "logo-stacked",
+      "width": 260,
+      "height": 265,
+      "mime": "image/png",
+      "sha256": "f782df245f9420eb26439bf87c1aae940d809828f51674a4994afc3b688e7f7b",
+      "source_crop": {
+        "left": 115,
+        "top": 746,
+        "width": 260,
+        "height": 265
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/logo-stacked.svg",
+      "role": "logo-stacked",
+      "width": 260,
+      "height": 265,
+      "mime": "image/svg+xml",
+      "sha256": "d5d612dc13d32d825e76b5ef074d5e2ba339db24e072a28fc425381ada99bebb",
+      "source_crop": {
+        "left": 115,
+        "top": 746,
+        "width": 260,
+        "height": 265
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/logo-reversed.png",
+      "role": "logo-reversed",
+      "width": 300,
+      "height": 275,
+      "mime": "image/png",
+      "sha256": "7f0235d2b2ea1a27bfdb7b2c135412c5108ddbb589b12d70b8c317c0bce80bcf",
+      "source_crop": {
+        "left": 480,
+        "top": 740,
+        "width": 300,
+        "height": 275
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/logo-reversed.svg",
+      "role": "logo-reversed",
+      "width": 300,
+      "height": 275,
+      "mime": "image/svg+xml",
+      "sha256": "ac9c1d148e437eea7b882c14c5dce63c1f64ff79d7081e871244a94da95696b2",
+      "source_crop": {
+        "left": 480,
+        "top": 740,
+        "width": 300,
+        "height": 275
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/symbol.png",
+      "role": "symbol",
+      "width": 270,
+      "height": 246,
+      "mime": "image/png",
+      "sha256": "f6070ee00d2acf44c6ec28266fa4c48acf979a1616e67af4810f857dc261d02e",
+      "source_crop": {
+        "left": 886,
+        "top": 739,
+        "width": 270,
+        "height": 246
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/symbol.svg",
+      "role": "symbol",
+      "width": 270,
+      "height": 246,
+      "mime": "image/svg+xml",
+      "sha256": "464b14bc1b5780df08b55e44cf777041c3454420c305eb61a34b13164bae8489",
+      "source_crop": {
+        "left": 886,
+        "top": 739,
+        "width": 270,
+        "height": 246
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/wordmark.png",
+      "role": "wordmark",
+      "width": 750,
+      "height": 178,
+      "mime": "image/png",
+      "sha256": "2bb36183dbfe37d6e4f54d5034bbff0594364aca575e866b5dbd1a87b80dff65",
+      "source_crop": {
+        "left": 438,
+        "top": 308,
+        "width": 750,
+        "height": 178
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/wordmark.svg",
+      "role": "wordmark",
+      "width": 750,
+      "height": 178,
+      "mime": "image/svg+xml",
+      "sha256": "5f7dec27d9fd0aeda9a0d3349b96586313506694fb103265bb7e68d34c541517",
+      "source_crop": {
+        "left": 438,
+        "top": 308,
+        "width": 750,
+        "height": 178
+      },
+      "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+      "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/small-icon.png",
+      "role": "small-icon",
+      "width": 336,
+      "height": 336,
+      "mime": "image/png",
+      "sha256": "1f87b0cbd27e9e7744c865ac19d4c50590dcc6080f982cd15bef0104c3e59bdc",
+      "source_crop": {
+        "left": 851,
+        "top": 714,
+        "width": 336,
+        "height": 336
+      },
+      "source_sheet": "brand/source/growth-arrow-approved-small-icon-sheet.png",
+      "source_sha256": "3dd2e19f48a52756e2821da45a3101b017cde71bd72b406eb68f900f3d2317d3",
+      "background_preserved": true,
+      "format_note": "Exact crop of approved original; no AI redraw"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/small-icon.svg",
+      "role": "small-icon",
+      "width": 336,
+      "height": 336,
+      "mime": "image/svg+xml",
+      "sha256": "e051fc672fed7d6e72854b18eb8ef0c3c5c36f2a2507cdb17cc24b7bae7bb828",
+      "source_crop": {
+        "left": 851,
+        "top": 714,
+        "width": 336,
+        "height": 336
+      },
+      "source_sheet": "brand/source/growth-arrow-approved-small-icon-sheet.png",
+      "source_sha256": "3dd2e19f48a52756e2821da45a3101b017cde71bd72b406eb68f900f3d2317d3",
+      "background_preserved": true,
+      "format_note": "SVG container with embedded original raster, not editable vector artwork"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-16.png",
+      "role": "favicon/app-icon",
+      "width": 16,
+      "height": 16,
+      "mime": "image/png",
+      "sha256": "8f4e2fec4569406ca945ec3509e7de3092e48e5cf4fc2dc5afe70be39b981075",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-32.png",
+      "role": "favicon/app-icon",
+      "width": 32,
+      "height": 32,
+      "mime": "image/png",
+      "sha256": "22cace47b0b0beef88c8e92ab94495189831dd278b8753548e18afddf2723528",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-48.png",
+      "role": "favicon/app-icon",
+      "width": 48,
+      "height": 48,
+      "mime": "image/png",
+      "sha256": "41232a83fa7e9029bbc41c9af5f8070f0ccdb61056d4f88d0b5524c9045ca6d6",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-180.png",
+      "role": "apple-touch-icon",
+      "width": 180,
+      "height": 180,
+      "mime": "image/png",
+      "sha256": "579928f70a8525fd8ef4d14ab30d07f3bfbe3545811e7cd914fb086be9e76730",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-192.png",
+      "role": "favicon/app-icon",
+      "width": 192,
+      "height": 192,
+      "mime": "image/png",
+      "sha256": "50abfa8469f8996001b10a682efb76d20b9b8067fcd3625585e5ff1653a20bba",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/icon-512.png",
+      "role": "favicon/app-icon",
+      "width": 512,
+      "height": 512,
+      "mime": "image/png",
+      "sha256": "d241cb1a9cd46ec948a69c94178ec038025dfd0aecb2d2d3fd31c497f9bf53a4",
+      "source": "small-icon.png",
+      "format_note": "Size derivative of approved arrow-only raster"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/favicon.ico",
+      "role": "favicon",
+      "mime": "image/x-icon",
+      "sizes": [
+        16,
+        32,
+        48
+      ],
+      "sha256": "2d38f136ba19104451073817f0aa574c3410d830c40ba5863f9b20321c4248fa"
+    },
+    {
+      "path": "public/brand/connected-growth-v1/og-default.png",
+      "role": "default-social-card",
+      "width": 1200,
+      "height": 630,
+      "mime": "image/png",
+      "sha256": "b646234356a76c0de22dfb91b9f2d39fad9838c0546d0f923b12aa1646194c5e"
+    }
+  ],
+  "repository": "Abneos/abneos-website",
+  "ref": "1a93cc48637284624eecf063916199c90383f30b",
+  "verified_production_commit": "f41f4d0d976f4fa5688ba3ff0ee06069fd0261c5"
+}

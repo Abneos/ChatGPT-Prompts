@@ -1,6 +1,6 @@
 {
   "name": "Connected Growth",
-  "version": "concept-1.0",
+  "version": "assets-1.0",
   "approved_by": "Alan Clark",
   "approved_at": "2026-12-08",
   "approval_reference": "Explicit 'Approved' reply to Connected Growth concept in this conversation.",
@@ -8,8 +8,8 @@
   "source_description": "Generated review sheet: growth-arrow A with connector and lowercase abneos; stacked, reversed and symbol variants.",
   "source_thread_file": "generated_images/exec-9a3453f9-d096-4c07-b6c1-5690c604047b.png",
   "scope": "Main logo uses connector. Small favicons may use simpler arrow-only symbol. Website theme colours and fonts retained.",
-  "status": "approved_design_production_assets_pending",
-  "production_gate": "Prepare standalone exact artwork and SVG/PNG variants, pin checksums, verify small sizes and apply to Slides. Existing website-symbol-v1.svg is legacy reference, not the new Connected Growth artwork. Do not deploy/recolour/redraw it as the new mark.",
+  "status": "approved_in_use",
+  "production_gate": "Passed protected preview QA and post-live browser verification.",
   "naming": {
     "public_brand": "Abneos",
     "logo_wordmark": "abneos",
@@ -18,7 +18,13 @@
     "approved_by": "Alan Clark",
     "approved_at": "2026-12-08",
     "approval_reference": "Explicit Approved reply to recommendation to use Abneos alone with no tagline attached.",
-    "legal_boundary": "Preserve legal and trading-name wording in legal notices, contracts and invoices pending separate review.",
-    "deployment_status": "recorded; website and production assets not changed"
-  }
+    "legal_boundary": "Retain Alan Clark trading as Abneos Dynamic Marketing in legal notices, consent, contracts, invoices, Stripe and payment records. Public brand is Abneos; no attached tagline.",
+    "deployment_status": "live_website_and_existing_slides_updated"
+  },
+  "asset_manifest": {
+    "repository": "Abneos/abneos-website",
+    "path": "public/brand/connected-growth-v1/asset-manifest.json",
+    "ref": "1a93cc48637284624eecf063916199c90383f30b"
+  },
+  "format_note": "Exact approved raster crops and derivatives. SVG containers embed original PNG; no editable vector or transparent master claimed."
 }

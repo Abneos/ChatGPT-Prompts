@@ -19,8 +19,45 @@
     {
       "name": "Abneos logo in vibrant colours.png",
       "url": "https://chatgpt.com/library?file_id=libfile_423597ba9db08191a789decd83e92a73&account_id=personal",
-      "scope": "Existing generated design retained for comparison with newer concept; do not infer rejection from website reference instruction.",
-      "status": "candidate_pending_owner_selection"
+      "scope": "Historical candidate. Connected Growth selected by Alan Clark on 8 December 2026.",
+      "status": "historical_not_selected"
+    },
+    {
+      "name": "Previous website header symbol and inline favicon",
+      "repository": "Abneos/abneos-website",
+      "ref": "37cc7b81d0d16625edd405004cd0d24f8cbee1d5",
+      "paths": [
+        "src/components/Header.tsx",
+        "src/components/Footer.tsx",
+        "index.html"
+      ],
+      "registry_asset": {
+        "variant": "website-header-symbol",
+        "path": "brand-registry/assets/abneos/website-symbol-v1.svg",
+        "sha256": "efb6de686cc87f2f9fb7225de4740de8de68892d0a7b37e59eb692cb17a9840b",
+        "width": 240,
+        "height": 240,
+        "colours": {
+          "main": "#2DD4BF",
+          "crossbar": "#38BDF8",
+          "dot": "#B45309"
+        },
+        "normalisation": "Exact website header SVG paths. JSX attribute names serialised as SVG attributes; inherited currentColor explicitly resolved to #2DD4BF. No paths or artwork redrawn.",
+        "usage": "Unmodified symbol on a navy background; keep square proportions and clear space. Website typography remains native text. This does not approve a new logo or portrait.",
+        "selection_status": "legacy_website_reference",
+        "newer_candidates": [
+          {
+            "name": "Abneos logo in vibrant colours.png",
+            "library_file_id": "libfile_423597ba9db08191a789decd83e92a73"
+          },
+          {
+            "name": "Abneos Digital Growth Banner.png",
+            "library_file_id": "libfile_fde3_f-a6209a4af49c8191aba42bdc06991d66_14bc7090634881918dfc1e6e0b0729fc"
+          }
+        ]
+      },
+      "status": "historical_superseded",
+      "scope": "Retained for history only; new work uses Connected Growth."
     }
   ],
   "preservation": "Original files retain their locations and permissions. This archive supersedes their identity instructions without deleting useful content."

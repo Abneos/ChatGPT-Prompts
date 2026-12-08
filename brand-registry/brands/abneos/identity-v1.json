@@ -1,16 +1,15 @@
 {
-  "version": "1.0",
-  "status": "approved_design_production_assets_pending",
+  "version": "1.1",
+  "status": "approved",
   "approved_at": "2026-12-08",
   "approved_by": "Alan Clark",
   "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
   "reference_url": "https://abneos.com/",
   "source": {
     "repository": "Abneos/abneos-website",
-    "ref": "37cc7b81d0d16625edd405004cd0d24f8cbee1d5",
-    "guidelines": "public/projects/brand-guidelines.json",
-    "header": "src/components/Header.tsx",
-    "header_blob_sha": "5dc0e452a72c1dadd38454d8ab0db3ba4f77340b"
+    "ref": "1a93cc48637284624eecf063916199c90383f30b",
+    "guidelines": "public/brand/connected-growth-v1/brand-guidelines.json",
+    "asset_manifest": "public/brand/connected-growth-v1/asset-manifest.json"
   },
   "palette": {
     "navy": "#0b1f33",
@@ -24,6 +23,81 @@
     "editorialAccent": "Georgia"
   },
   "logo": {
+    "path": "public/brand/connected-growth-v1/logo-primary.png",
+    "role": "logo-primary",
+    "width": 1110,
+    "height": 325,
+    "mime": "image/png",
+    "sha256": "a42caf088bdad991cf3849fb0783baad6db7a5b097b1defb326dacc78a3a7b38",
+    "source_crop": {
+      "left": 78,
+      "top": 235,
+      "width": 1110,
+      "height": 325
+    },
+    "source_sheet": "brand/source/connected-growth-approved-sheet.png",
+    "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+    "background_preserved": true,
+    "format_note": "Exact crop of approved original; no AI redraw",
+    "repository": "Abneos/abneos-website",
+    "ref": "1a93cc48637284624eecf063916199c90383f30b",
+    "approved_by": "Alan Clark",
+    "approved_at": "2026-12-08"
+  },
+  "socials": {
+    "core": true,
+    "scope": [
+      "social profiles",
+      "content planning",
+      "approval",
+      "publishing workflows",
+      "performance reporting"
+    ],
+    "activation": "Connected accounts and publishing require their applicable existing approvals."
+  },
+  "supersession": "Connected Growth supersedes old website header/footer symbol and favicon, and older visual guidelines. Original references retained in archive.",
+  "selected_logo": {
+    "name": "Connected Growth",
+    "version": "assets-1.0",
+    "approved_by": "Alan Clark",
+    "approved_at": "2026-12-08",
+    "approval_reference": "Explicit 'Approved' reply to Connected Growth concept in this conversation.",
+    "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+    "source_description": "Generated review sheet: growth-arrow A with connector and lowercase abneos; stacked, reversed and symbol variants.",
+    "source_thread_file": "generated_images/exec-9a3453f9-d096-4c07-b6c1-5690c604047b.png",
+    "scope": "Main logo uses connector. Small favicons may use simpler arrow-only symbol. Website theme colours and fonts retained.",
+    "status": "approved_in_use",
+    "production_gate": "Passed protected preview QA and post-live browser verification.",
+    "naming": {
+      "public_brand": "Abneos",
+      "logo_wordmark": "abneos",
+      "attached_tagline": null,
+      "remove_from_customer_facing_identity": "Dynamic Marketing",
+      "approved_by": "Alan Clark",
+      "approved_at": "2026-12-08",
+      "approval_reference": "Explicit Approved reply to recommendation to use Abneos alone with no tagline attached.",
+      "legal_boundary": "Retain Alan Clark trading as Abneos Dynamic Marketing in legal notices, consent, contracts, invoices, Stripe and payment records. Public brand is Abneos; no attached tagline.",
+      "deployment_status": "live_website_and_existing_slides_updated"
+    },
+    "asset_manifest": {
+      "repository": "Abneos/abneos-website",
+      "path": "public/brand/connected-growth-v1/asset-manifest.json",
+      "ref": "1a93cc48637284624eecf063916199c90383f30b"
+    },
+    "format_note": "Exact approved raster crops and derivatives. SVG containers embed original PNG; no editable vector or transparent master claimed."
+  },
+  "naming": {
+    "public_brand": "Abneos",
+    "logo_wordmark": "abneos",
+    "attached_tagline": null,
+    "remove_from_customer_facing_identity": "Dynamic Marketing",
+    "approved_by": "Alan Clark",
+    "approved_at": "2026-12-08",
+    "approval_reference": "Explicit Approved reply to recommendation to use Abneos alone with no tagline attached.",
+    "legal_boundary": "Retain Alan Clark trading as Abneos Dynamic Marketing in legal notices, consent, contracts, invoices, Stripe and payment records. Public brand is Abneos; no attached tagline.",
+    "deployment_status": "live_website_and_existing_slides_updated"
+  },
+  "legacy_logo": {
     "variant": "website-header-symbol",
     "path": "brand-registry/assets/abneos/website-symbol-v1.svg",
     "sha256": "efb6de686cc87f2f9fb7225de4740de8de68892d0a7b37e59eb692cb17a9840b",
@@ -48,52 +122,35 @@
       }
     ]
   },
-  "socials": {
-    "core": true,
-    "scope": [
-      "social profiles",
-      "content planning",
-      "approval",
-      "publishing workflows",
-      "performance reporting"
+  "payments": {
+    "legal_operator": "Alan Clark trading as Abneos Dynamic Marketing",
+    "stripe_account_name": "Alan Clark trading as Abneos Dynamic Marketing",
+    "verified_at": "2026-12-08",
+    "source": "Connected Stripe live account identity read",
+    "changes": "No Stripe, statement descriptor, billing or payment configuration changed."
+  },
+  "slides": {
+    "url": "https://docs.google.com/presentation/d/1NWtLPuX39I22UkNozenNzCiSk_MoCW_bNK80sMbBodc/edit",
+    "status": "updated_in_place",
+    "scope": "Two-slide Digital Home explainer. Includes social profiles, planning, approvals, publishing and reporting. Capability activation remains conditional on agreed setup."
+  },
+  "deployment": {
+    "repository": "Abneos/abneos-website",
+    "commit": "f41f4d0d976f4fa5688ba3ff0ee06069fd0261c5",
+    "pull_request": "https://github.com/Abneos/abneos-website/pull/99",
+    "preview_qa": "https://github.com/Abneos/abneos-website/actions/runs/48170918289",
+    "production_run": "https://github.com/Abneos/abneos-website/actions/runs/48171411451",
+    "quality_run": "https://github.com/Abneos/abneos-website/actions/runs/48171411364",
+    "verified_url": "https://abneos.com/",
+    "post_live_checks": [
+      "Primary logo loaded at original width 1110",
+      "Header public name Abneos",
+      "Approved favicon path",
+      "Outfit headings and Plus Jakarta Sans body",
+      "Legal footer and privacy controller identity retained",
+      "Digital contact card logo loaded"
     ],
-    "activation": "Connected accounts and publishing require their applicable existing approvals."
-  },
-  "supersession": "Older visual specifications are historical only for new Abneos artwork. Existing live variants, including the favicon, are not changed by this registration.",
-  "selected_logo": {
-    "name": "Connected Growth",
-    "version": "concept-1.0",
-    "approved_by": "Alan Clark",
-    "approved_at": "2026-12-08",
-    "approval_reference": "Explicit 'Approved' reply to Connected Growth concept in this conversation.",
-    "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
-    "source_description": "Generated review sheet: growth-arrow A with connector and lowercase abneos; stacked, reversed and symbol variants.",
-    "source_thread_file": "generated_images/exec-9a3453f9-d096-4c07-b6c1-5690c604047b.png",
-    "scope": "Main logo uses connector. Small favicons may use simpler arrow-only symbol. Website theme colours and fonts retained.",
-    "status": "approved_design_production_assets_pending",
-    "production_gate": "Prepare standalone exact artwork and SVG/PNG variants, pin checksums, verify small sizes and apply to Slides. Existing website-symbol-v1.svg is legacy reference, not the new Connected Growth artwork. Do not deploy/recolour/redraw it as the new mark.",
-    "approval_record": "brand-registry/brands/abneos/connected-growth-approval-v1.json",
-    "naming": {
-      "public_brand": "Abneos",
-      "logo_wordmark": "abneos",
-      "attached_tagline": null,
-      "remove_from_customer_facing_identity": "Dynamic Marketing",
-      "approved_by": "Alan Clark",
-      "approved_at": "2026-12-08",
-      "approval_reference": "Explicit Approved reply to recommendation to use Abneos alone with no tagline attached.",
-      "legal_boundary": "Preserve legal and trading-name wording in legal notices, contracts and invoices pending separate review.",
-      "deployment_status": "recorded; website and production assets not changed"
-    }
-  },
-  "naming": {
-    "public_brand": "Abneos",
-    "logo_wordmark": "abneos",
-    "attached_tagline": null,
-    "remove_from_customer_facing_identity": "Dynamic Marketing",
-    "approved_by": "Alan Clark",
-    "approved_at": "2026-12-08",
-    "approval_reference": "Explicit Approved reply to recommendation to use Abneos alone with no tagline attached.",
-    "legal_boundary": "Preserve legal and trading-name wording in legal notices, contracts and invoices pending separate review.",
-    "deployment_status": "recorded; website and production assets not changed"
+    "external_social_profiles": "Not changed by this release; use registered artwork for profile updates.",
+    "no_additional_paid_services": true
   }
 }
