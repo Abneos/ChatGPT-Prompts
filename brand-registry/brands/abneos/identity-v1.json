@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "status": "approved",
+  "approved_at": "2026-12-08",
+  "approved_by": "Alan Clark",
+  "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
+  "reference_url": "https://abneos.com/",
+  "source": {
+    "repository": "Abneos/abneos-website",
+    "ref": "37cc7b81d0d16625edd405004cd0d24f8cbee1d5",
+    "guidelines": "public/projects/brand-guidelines.json",
+    "header": "src/components/Header.tsx",
+    "header_blob_sha": "5dc0e452a72c1dadd38454d8ab0db3ba4f77340b"
+  },
+  "palette": {
+    "navy": "#0b1f33",
+    "teal": "#076c67",
+    "mint": "#a9dfcd",
+    "paper": "#f7f6f1"
+  },
+  "typography": {
+    "headings": "Outfit",
+    "body": "Plus Jakarta Sans",
+    "editorialAccent": "Georgia"
+  },
+  "logo": {
+    "variant": "website-header-symbol",
+    "path": "brand-registry/assets/abneos/website-symbol-v1.svg",
+    "sha256": "efb6de686cc87f2f9fb7225de4740de8de68892d0a7b37e59eb692cb17a9840b",
+    "width": 240,
+    "height": 240,
+    "colours": {
+      "main": "#2DD4BF",
+      "crossbar": "#38BDF8",
+      "dot": "#B45309"
+    },
+    "normalisation": "Exact website header SVG paths. JSX attribute names serialised as SVG attributes; inherited currentColor explicitly resolved to #2DD4BF. No paths or artwork redrawn.",
+    "usage": "Unmodified symbol on a navy background; keep square proportions and clear space. Website typography remains native text. This does not approve a new logo or portrait."
+  },
+  "socials": {
+    "core": true,
+    "scope": [
+      "social profiles",
+      "content planning",
+      "approval",
+      "publishing workflows",
+      "performance reporting"
+    ],
+    "activation": "Connected accounts and publishing require their applicable existing approvals."
+  },
+  "supersession": "Older visual specifications are historical only for new Abneos artwork. Existing live variants, including the favicon, are not changed by this registration."
+}
