@@ -1,0 +1,13 @@
+{
+  "name": "Connected Growth",
+  "version": "concept-1.0",
+  "approved_by": "Alan Clark",
+  "approved_at": "2026-12-08",
+  "approval_reference": "Explicit 'Approved' reply to Connected Growth concept in this conversation.",
+  "source_sha256": "9d690e491c501a5eaa362f80bf917eb85fdec37670d2e159afaf19cc6794ef4a",
+  "source_description": "Generated review sheet: growth-arrow A with connector and lowercase abneos; stacked, reversed and symbol variants.",
+  "source_thread_file": "generated_images/exec-9a3453f9-d096-4c07-b6c1-5690c604047b.png",
+  "scope": "Main logo uses connector. Small favicons may use simpler arrow-only symbol. Website theme colours and fonts retained.",
+  "status": "approved_design_production_assets_pending",
+  "production_gate": "Prepare standalone exact artwork and SVG/PNG variants, pin checksums, verify small sizes and apply to Slides. Existing website-symbol-v1.svg is legacy reference, not the new Connected Growth artwork. Do not deploy/recolour/redraw it as the new mark."
+}
