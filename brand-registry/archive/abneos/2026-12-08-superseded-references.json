@@ -19,8 +19,8 @@
     {
       "name": "Abneos logo in vibrant colours.png",
       "url": "https://chatgpt.com/library?file_id=libfile_423597ba9db08191a789decd83e92a73&account_id=personal",
-      "scope": "AI-generated candidate, not approved website symbol",
-      "status": "excluded_candidate"
+      "scope": "Existing generated design retained for comparison with newer concept; do not infer rejection from website reference instruction.",
+      "status": "candidate_pending_owner_selection"
     }
   ],
   "preservation": "Original files retain their locations and permissions. This archive supersedes their identity instructions without deleting useful content."
