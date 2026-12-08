@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "status": "approved",
+  "status": "approved_theme_logo_review_pending",
   "approved_at": "2026-12-08",
   "approved_by": "Alan Clark",
   "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
@@ -35,7 +35,18 @@
       "dot": "#B45309"
     },
     "normalisation": "Exact website header SVG paths. JSX attribute names serialised as SVG attributes; inherited currentColor explicitly resolved to #2DD4BF. No paths or artwork redrawn.",
-    "usage": "Unmodified symbol on a navy background; keep square proportions and clear space. Website typography remains native text. This does not approve a new logo or portrait."
+    "usage": "Unmodified symbol on a navy background; keep square proportions and clear space. Website typography remains native text. This does not approve a new logo or portrait.",
+    "selection_status": "under_review",
+    "newer_candidates": [
+      {
+        "name": "Abneos logo in vibrant colours.png",
+        "library_file_id": "libfile_423597ba9db08191a789decd83e92a73"
+      },
+      {
+        "name": "Abneos Digital Growth Banner.png",
+        "library_file_id": "libfile_fde3_f-a6209a4af49c8191aba42bdc06991d66_14bc7090634881918dfc1e6e0b0729fc"
+      }
+    ]
   },
   "socials": {
     "core": true,
