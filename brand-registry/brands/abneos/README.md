@@ -23,3 +23,6 @@ Alan approved Connected Growth on 8 December 2026: Growth Arrow concept 01 combi
 
 ## Historical material
 Archive is by reference: preserve original files and their IDs; exclude superseded visual specifications from current creative briefs. Older documents may remain valid for unrelated content. No originals deleted or moved across permission boundaries.
+
+## Customer-facing name — approved 8 December 2026
+Use **Abneos** as the customer-facing brand name and **abneos** in the approved logo wordmark. Drop **Dynamic Marketing** from the logo and customer-facing brand lockups. No attached tagline. A separate descriptive sentence may explain the offer where needed. Alan explicitly approved this decision in this conversation. Existing legal/trading-name disclosures, contracts and invoices remain unchanged pending review. This record does not claim website or production asset deployment.
