@@ -4,10 +4,21 @@
   "note": "No files are marked approved until exact authorised originals have been verified.",
   "brands": {
     "abneos": {
-      "status": "pending_assets",
-      "assets": {},
-      "approved_at": null,
-      "approved_by": null,
+      "status": "approved",
+      "assets": {
+        "website_symbol": {
+          "path": "brand-registry/assets/abneos/website-symbol-v1.svg",
+          "version": "1.0",
+          "width": 240,
+          "height": 240,
+          "sha256": "efb6de686cc87f2f9fb7225de4740de8de68892d0a7b37e59eb692cb17a9840b",
+          "scope": "Unmodified symbol on a navy background; keep square proportions and clear space. Website typography remains native text. This does not approve a new logo or portrait.",
+          "approved_by": "Alan Clark",
+          "approved_at": "2026-12-08"
+        }
+      },
+      "approved_at": "2026-12-08",
+      "approved_by": "Alan Clark",
       "candidates": [
         {
           "variant": "favicon",
@@ -15,7 +26,11 @@
           "record": "brand-registry/candidates/abneos.md",
           "status": "awaiting_authoritative_approval"
         }
-      ]
+      ],
+      "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
+      "identity": "brand-registry/brands/abneos/identity-v1.json",
+      "brand_wiki": "brand-registry/brands/abneos/README.md",
+      "archive": "brand-registry/archive/abneos/2026-12-08-superseded-references.json"
     },
     "uaethrive": {
       "status": "approved",
