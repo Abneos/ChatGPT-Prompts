@@ -4,7 +4,7 @@
   "note": "No files are marked approved until exact authorised originals have been verified.",
   "brands": {
     "abneos": {
-      "status": "approved",
+      "status": "pending_logo_review",
       "assets": {
         "website_symbol": {
           "path": "brand-registry/assets/abneos/website-symbol-v1.svg",
@@ -30,7 +30,8 @@
       "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
       "identity": "brand-registry/brands/abneos/identity-v1.json",
       "brand_wiki": "brand-registry/brands/abneos/README.md",
-      "archive": "brand-registry/archive/abneos/2026-12-08-superseded-references.json"
+      "archive": "brand-registry/archive/abneos/2026-12-08-superseded-references.json",
+      "logo_review": "Owner queried newer logo design on 2026-12-08. Website palette and typography remain selected; website symbol is recorded as an existing source, not a final choice over newer concepts. Hold presentation logo application."
     },
     "uaethrive": {
       "status": "approved",
