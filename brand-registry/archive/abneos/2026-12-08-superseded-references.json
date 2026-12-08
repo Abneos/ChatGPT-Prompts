@@ -1,0 +1,27 @@
+{
+  "archived_at": "2026-12-08",
+  "method": "reference_archive",
+  "superseded_by": "brand-registry/brands/abneos/identity-v1.json",
+  "approval_reference": "Alan Clark instruction in this conversation, 2026-12-08: register the current website identity and use its colours, fonts and logo.",
+  "entries": [
+    {
+      "name": "PDF Guideline.pdf",
+      "url": "https://drive.google.com/file/d/1kTRcCPWU24rMNtn1C-aFcIZ29uBYIJGz/view",
+      "scope": "2022 green/red logo and Play/Architects Daughter guidance",
+      "status": "historical_not_current"
+    },
+    {
+      "name": "Abneos-Social-Brand-Setup.xls",
+      "url": "https://chatgpt.com/library?file_id=libfile_97e28f63da94819183735c47ce44c5bf&account_id=personal",
+      "scope": "Brand Brief colours #00A6A6 and #155EEF as the primary presentation theme; other content retained",
+      "status": "visual_theme_superseded_only"
+    },
+    {
+      "name": "Abneos logo in vibrant colours.png",
+      "url": "https://chatgpt.com/library?file_id=libfile_423597ba9db08191a789decd83e92a73&account_id=personal",
+      "scope": "AI-generated candidate, not approved website symbol",
+      "status": "excluded_candidate"
+    }
+  ],
+  "preservation": "Original files retain their locations and permissions. This archive supersedes their identity instructions without deleting useful content."
+}
