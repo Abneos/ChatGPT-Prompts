@@ -162,3 +162,7 @@ For every material release:
 ## Standing infrastructure and CI cost policy
 
 For infrastructure, CI/CD, runtime automation, scheduled processing and communications, also apply the [Abneos Infrastructure and CI Cost Standard](ABNEOS_INFRASTRUCTURE_CI_COST_STANDARD.md). Prefer the existing Cloudflare runtime and compatible cost-effective native builds; retain GitHub source control and essential checks. Verify costs and equivalent release safeguards before changing the deployment route.
+
+## BB3.0 entity and reputation release check
+
+Apply the [Abneos Universal Entity & Reputation Intelligence Standard 2027](https://github.com/Abneos/abneos-search-intelligence/blob/main/docs/universal-entity-reputation-intelligence-2027.md) before materially changing an About page, service page, offer, business profile or structured entity data. Record the existing private Brand Wiki version used and verify that each new public claim is current, operational and explicitly approved. Check entity consistency against current pages, schema, official social profiles and eligible directories. Inspect the actual conversion journey in preview and independently after approved publication. Track qualified outcomes separately from visibility. Keep unknown evidence visibly unknown, and preserve release and external-action approval gates.
