@@ -162,3 +162,13 @@ For every material release:
 ## Standing infrastructure and CI cost policy
 
 For infrastructure, CI/CD, runtime automation, scheduled processing and communications, also apply the [Abneos Infrastructure and CI Cost Standard](ABNEOS_INFRASTRUCTURE_CI_COST_STANDARD.md). Prefer the existing Cloudflare runtime and compatible cost-effective native builds; retain GitHub source control and essential checks. Verify costs and equivalent release safeguards before changing the deployment route.
+
+## Commercial intent evidence for search-led pages
+
+For comparisons, alternatives, offers, pricing and other decision-led pages:
+
+1. Start with existing Search Console and the private Website Architecture & SEO Register. Classify alternatives, comparisons, pricing, purchase, evaluation and problem intent. Capture the source, date range, impressions, clicks, position, brand fit and sample limitations. No visible query is not proof of no demand.
+2. Check actual ranking URLs, their canonical ownership, and existing or planned pages with the same purpose. Multiple URLs are an investigation signal, not proof of harmful cannibalisation. Strengthen an appropriate existing page first. Before proposing a new URL, record the distinct buying task and why the existing page cannot meet it.
+3. Use an approved Brand Wiki version for audiences, offers, limits, pricing and differentiators. Date and source competitor facts, disclose commercial relationships where relevant and avoid unsupported ranking, conversion or performance claims. Record the intended conversion action separately from GSC clicks.
+4. Put recommendations in the private Digital Home reporting workflow. Retain separate editorial and publication approval and explicit approval for redirects, deletions, canonical changes, noindex and material rewrites. Verify the published URL and conversion action after approval and release.
+5. Review the read-only evidence in the existing weekly Search Intelligence cycle where enabled. Reuse existing metrics and budgets. Do not introduce a second scheduler or a paid dependency for this check.
