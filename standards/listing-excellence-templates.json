@@ -107,6 +107,29 @@
       "opening_hours",
       "quote_basis",
       "contact"
+    ],
+    "pet_care": [
+      "animal_types",
+      "grooming_or_care_services",
+      "appointment_policy",
+      "price_basis",
+      "handling_and_access",
+      "verified_qualifications"
+    ],
+    "financial_services": [
+      "advice_specialisms",
+      "service_area",
+      "consultation",
+      "fee_basis",
+      "verified_regulatory_status"
+    ],
+    "events": [
+      "event_types",
+      "dates_and_exclusions",
+      "venue_and_capacity",
+      "ticket_or_quote_basis",
+      "booking_policy",
+      "access_and_facilities"
     ]
   }
 }
