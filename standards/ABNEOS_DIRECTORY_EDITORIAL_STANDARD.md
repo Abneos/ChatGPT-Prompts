@@ -12,3 +12,5 @@ Applies to every Abneos directory brand, including BizThrive and UAEThrive, for 
 - Use existing hosting and capabilities; respect existing publication approval gates. Preview QA: content, action links, filters, keyboard, mobile, SEO/robots and evidence. Post-live: confirm exact deployed revision, representative pages, canonical/sitemap, interactions and links. No new spending or outreach without approval.
 
 Reference implementation: [BizThrive filterable cards](https://github.com/Abneos/bizthrive/blob/main/lib/directory-next/SeasonalGuideCards.tsx). Apply the contract to each directory's own data and branding; this standard does not itself deploy changes to other directories.
+
+For the full directory profile and enrichment workflow, apply the [Listing Excellence Standard](ABNEOS_LISTING_EXCELLENCE_STANDARD.md).

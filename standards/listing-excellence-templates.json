@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "common": [
+    "identity_and_location",
+    "original_description",
+    "services_or_experiences",
+    "opening_or_availability",
+    "price_or_quote_basis",
+    "public_contact_and_action",
+    "access_and_facilities",
+    "approved_media",
+    "customer_questions",
+    "related_discovery",
+    "field_source_review",
+    "owner_claim_and_correction"
+  ],
+  "templates": {
+    "attractions": [
+      "what_to_see",
+      "admission",
+      "opening_and_closures",
+      "access_and_facilities",
+      "getting_there",
+      "seasonal_events",
+      "related_places"
+    ],
+    "hospitality": [
+      "menu_and_cuisine",
+      "dietary_options",
+      "opening_hours",
+      "booking_policy",
+      "access_and_facilities",
+      "family_and_dog_policy",
+      "sports_and_events"
+    ],
+    "accommodation": [
+      "room_types",
+      "check_in_out",
+      "parking",
+      "access_and_facilities",
+      "booking_policy",
+      "guest_guides"
+    ],
+    "trades": [
+      "services",
+      "service_area",
+      "hours_and_emergency_policy",
+      "quote_basis",
+      "verified_qualifications",
+      "contact"
+    ],
+    "automotive": [
+      "services",
+      "vehicle_specialism",
+      "mobile_or_workshop",
+      "quote_basis",
+      "verified_qualifications",
+      "booking_policy"
+    ],
+    "property": [
+      "services",
+      "coverage",
+      "property_types",
+      "valuation_or_enquiry",
+      "verified_memberships"
+    ],
+    "beauty_wellness": [
+      "treatments",
+      "appointment_policy",
+      "price_basis",
+      "access_and_facilities",
+      "gift_vouchers",
+      "verified_qualifications"
+    ],
+    "education": [
+      "subjects_and_levels",
+      "delivery_format",
+      "location_or_online",
+      "availability",
+      "fees",
+      "verified_qualifications"
+    ],
+    "professional_services": [
+      "specialisms",
+      "service_area",
+      "consultation",
+      "fees",
+      "verified_regulation"
+    ],
+    "retail": [
+      "products",
+      "opening_hours",
+      "collection_delivery",
+      "returns_policy",
+      "access_and_facilities"
+    ],
+    "healthcare": [
+      "services",
+      "appointment_policy",
+      "access_and_facilities",
+      "verified_regulation",
+      "fees"
+    ],
+    "general": [
+      "services",
+      "service_area",
+      "opening_hours",
+      "quote_basis",
+      "contact"
+    ]
+  }
+}

@@ -10,3 +10,5 @@ These are the canonical shared standards for Abneos work. Preserve existing proj
 - Branded assets: [Brand Identity Standard](standards/ABNEOS_BRAND_IDENTITY_STANDARD.md).
 
 New Abneos repositories must reference the production-readiness (including task and test evidence) and infrastructure and CI cost standards and, for brand websites, the Digital Home Access Standard in their AGENTS.md. Tools and agents working elsewhere must explicitly load the applicable standards; this repository's instructions are not automatically inherited across repositories or ChatGPT sessions.
+
+- All directory brands: [Listing Excellence Standard](standards/ABNEOS_LISTING_EXCELLENCE_STANDARD.md) and its reusable category research templates.
