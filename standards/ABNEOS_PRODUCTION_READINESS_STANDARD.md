@@ -5,6 +5,26 @@ Mandatory production-readiness baseline for Abneos-owned websites and web applic
 
 This is a baseline audit, not a penetration test, infrastructure audit, business-logic certification or legal compliance certification.
 
+## Portfolio-wide task and test evidence — mandatory before starting work
+
+Applies to every Abneos-owned brand, client project, shared product and integration (including non-website work), across chats, agents, repositories and implementations. The purpose is to prevent duplicate engineering, repeated setup, unnecessary charges and loss of operational knowledge.
+
+**Before starting:** identify the brand, exact capability and intended environment. Read the existing private Brand Wiki / Digital Home record and the canonical repository's implementation, releases and test evidence; verify the active deployment and relevant configuration when needed. Search shared components and prior provider registrations first. A missing binding or a missing link in one client interface is not evidence that the shared integration does not exist. Do not create a replacement application, OAuth registration, database, webhook, workflow or test suite merely because the current agent cannot see it.
+
+**After work:** update the existing authoritative evidence record before declaring completion. The private Brand Wiki should link to that record (not duplicate it); reuse the shared product's evidence record across brands and add only tenant-specific evidence to each brand. The portfolio owner entry remains home.abneos.com. Public wikis must never disclose private operational details, credentials or customer/account data. Do not create a new tracking system where GitHub, the existing Wiki and Digital Home suffice.
+
+For each task/capability, retain:
+- stable task/capability ID, brand/shared component, concise intended outcome and current status;
+- implementation/repository path, commit, environment, exact deployment/version and verified URL where applicable;
+- test date, command or test evidence link, result (including failures/deferred checks), what was actually exercised and its limits;
+- evidence classification: planned, implemented but unverified, fixture/simulation, actual provider sandbox, actual isolated test organisation, staged/preview, or live verified. Record PASS/FAIL/DEFERRED/N/A separately for each check; passing sample tests is not live acceptance;
+- approval/ownership/tenant, dependencies and configuration requirements by name only, no secrets, tokens or real customer data;
+- precisely what remains, who owns it, and any rollback/reference.
+
+Mark older instructions as historical/superseded; put the current reconciled status and latest evidence first. Keep historical evidence rather than wiping it. Do not rerun passed unchanged tests solely because a new agent/chat is involved; however, recheck material changes, stale/deployment-sensitive evidence, mandatory scheduled audits and the exact pre-live/post-live release gates. Prior shared tests prove only the tested code/configuration: new client authorisation, tenant isolation, callback, currency, permissions and live journey verification remain distinct until observed.
+
+Every handover/completion report must link the canonical evidence, distinguish new work from reused work and identify genuine blockers. If evidence is absent, conflicting or inaccessible, mark it DEFERRED and reconcile it rather than assume completion or rebuild. This is a standing workflow requirement, not authority to publish, spend, change permissions or activate live providers.
+
 ## Required triggers
 Run the audit:
 - before first production launch;
