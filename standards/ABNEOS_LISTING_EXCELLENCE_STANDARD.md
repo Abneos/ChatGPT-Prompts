@@ -30,6 +30,17 @@ Use [listing-excellence-templates.json](listing-excellence-templates.json) as th
 5. Verify mobile/card navigation, full detail, official links, related discovery, content safety, accessibility, canonical and sitemap; post-live check exact deployment. Record evidence in existing repository/review workflow.
 6. Enable owner claim/correction invites and approved contact journeys only once those are actually operational. Never contact businesses automatically merely because a record is enriched.
 
+## Cold-reader acceptance gate (all directories)
+
+Review the rendered customer journey as someone arriving from search who knows nothing about the directory or the provider. Apply this equally to category pages, full listings, discovery hubs and editorial guides.
+
+- First screen: immediately identify who/what/where; present a meaningful next step. Avoid a large decorative hero or illustration that postpones the search, filter, shortlist or essential decision information.
+- Shortlist: organise and filter around customer intent (location, service/activity, budget or other evidenced category attributes). Show significant restrictions and the price basis where supported, link to the canonical full profile first, and retain direct official contact/booking access. Use a neutral “View details” action on known unavailable records.
+- Full profile: place visit/purchase essentials and current or forthcoming relevant events before optional material. Show exact evidence-backed price, access, operating arrangements and facilities where known; date-stamp reference prices and conditions. Do not hide a material limitation in a later section or claim live availability from static facts.
+- Related discovery: use real, relevant, geographically accurate internal profiles and guides; do not recommend known unavailable providers as ordinary actionable alternatives. Missing availability is not a claim of availability.
+- Editorial guides: put the decision/filter controls and useful local links ahead of decorative content; keep official source and booking links accessible. Expire explicitly dated inventory; re-review evergreen seasonal guidance.
+- Report PASS / WARNING / FAIL based on observed evidence, fix material issues, recheck mobile and desktop, then follow the existing pre-live approval and post-live verification gates. No longer copy for its own sake, no invented content, no additional spend unless approved.
+
 ## Adoption
 
 Shared template registry is the reference contract, not a new service or database. Use the existing directory starter, BizThrive directory views, and UAEThrive reviewed/sanitised public models and listing content agent. Each brand owns its mappings and rollout/release evidence. Apply on new/imported records and during scheduled backlog work; prioritise existing profiles and high-demand categories with enough evidence. Track completeness as known, unknown, not applicable, conflicting or review required; never make unknowns look verified. No mandate for a new paid service. Do not claim portfolio-wide production rollout until each directory is implemented, approved, deployed and checked.
