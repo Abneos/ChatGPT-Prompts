@@ -26,6 +26,10 @@ Mark older instructions as historical/superseded; put the current reconciled sta
 Every handover/completion report must link the canonical evidence, distinguish new work from reused work and identify genuine blockers. If evidence is absent, conflicting or inaccessible, mark it DEFERRED and reconcile it rather than assume completion or rebuild. This is a standing workflow requirement, not authority to publish, spend, change permissions or activate live providers.
 
 
+## ByzHubz client Brand Wiki — mandatory BB3.0 release gate
+
+All future ByzHubz client implementations must satisfy the [BB3.0 Living Brand Wiki Standard](ABNEOS_BB3_LIVING_BRAND_WIKI_STANDARD.md). The client must never have a separate manual Wiki maintenance task. Use approved content, normal business decisions and existing source/version records; no Buzz or Simon dependency. Apply the standard in the existing client workstream and retain both private preview and post-live evidence.
+
 ## Client-facing integration readiness — mandatory release gate
 
 For every brand, client and provider, do not equate a working reusable integration, passed fixture, sandbox payment, provider registration, present credential binding, or verified test organisation with a real client's production connection. For each client-facing Connect, Authorise, Enable or Pay action record the exact provider application, environment/data centre, tenant/business entity, permission scopes, callback/redirect URI, credentials' binding names, active release and evidence revision. Preserve prior shared tests; test only the changed or unverified boundaries.
