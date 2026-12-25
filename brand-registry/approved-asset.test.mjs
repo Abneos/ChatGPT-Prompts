@@ -16,6 +16,10 @@ test('real UAEThrive approved wordmark is embedded unchanged', () => {
     assert.equal(result.sha256,createHash('sha256').update(asset).digest('hex'));
     assert.ok(readFileSync(out,'utf8').includes(asset.toString('base64')));
     assert.throws(()=>render({brand:'uaethrive',variant:'favicon',background,out}),/variant missing/);
-    assert.throws(()=>render({brand:'bookbizzy',variant:'primary',background,out}),/not approved/);
+    const bb=render({brand:'bookbizzy',variant:'primary',background,out});
+    const bbOriginal=readFileSync(new URL('./assets/bookbizzy/logo.svg',import.meta.url));
+    assert.equal(bb.sha256,createHash('sha256').update(bbOriginal).digest('hex'));
+    assert.ok(readFileSync(out,'utf8').includes(bbOriginal.toString('base64')));
+    assert.throws(()=>render({brand:'warmecohome',variant:'primary',background,out}),/not approved/);
   } finally {rmSync(dir,{recursive:true,force:true});}
 });
