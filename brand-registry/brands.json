@@ -469,10 +469,70 @@
       ]
     },
     "bookbizzy": {
-      "status": "pending_assets",
-      "assets": {},
-      "approved_at": null,
-      "approved_by": null
+      "status": "approved",
+      "assets": {
+        "primary": {
+          "path": "brand-registry/assets/bookbizzy/logo.svg",
+          "version": "1.0",
+          "width": 330,
+          "height": 74,
+          "mime": "image/svg+xml",
+          "sha256": "eccae31fdf4bf262eddc7782f086a7302688c7dbbdaaeb2fdc8bc1e748bebeb5",
+          "scope": "Official horizontal wordmark and symbol",
+          "approved_by": "Alan Clark",
+          "approved_at": "2026-12-25",
+          "source": "https://bookbizzy.com/logo.svg",
+          "source_release": "Sites v49; byte-for-byte matched active source f201ff2077ba9b8bb529515d83ee830ed1d92550"
+        },
+        "favicon": {
+          "path": "brand-registry/assets/bookbizzy/favicon.svg",
+          "version": "1.0",
+          "width": 64,
+          "height": 64,
+          "mime": "image/svg+xml",
+          "sha256": "c5fa817fd22add5b2acf3e6ca72f799c186a2797e5f96e9f257a8221ee644687",
+          "scope": "Official scalable favicon and source for raster app icons",
+          "approved_by": "Alan Clark",
+          "approved_at": "2026-12-25",
+          "source": "https://bookbizzy.com/favicon.svg",
+          "source_release": "Sites v49; byte-for-byte matched active source f201ff2077ba9b8bb529515d83ee830ed1d92550"
+        },
+        "favicon_ico": {
+          "path": "brand-registry/assets/bookbizzy/favicon.ico",
+          "version": "1.0",
+          "width": 48,
+          "height": 48,
+          "mime": "image/x-icon",
+          "sha256": "2a0b0eb7122c6101a2744a327c829111e838a0fdcc9ab7c885a21fcfd9889520",
+          "scope": "Existing multi-size ICO (16/32/48px)",
+          "approved_by": "Alan Clark",
+          "approved_at": "2026-12-25",
+          "source": "https://bookbizzy.com/favicon.ico",
+          "source_release": "Sites v49; byte-for-byte matched active source f201ff2077ba9b8bb529515d83ee830ed1d92550",
+          "sizes": [
+            16,
+            32,
+            48
+          ]
+        },
+        "apple_touch_icon": {
+          "path": "brand-registry/assets/bookbizzy/apple-touch-icon.png",
+          "version": "1.0",
+          "width": 180,
+          "height": 180,
+          "mime": "image/png",
+          "sha256": "3b4e76ddd326162dfcfae7d4a594cd76331024452b16f5c0a77eff4afecb4eaa",
+          "scope": "Existing Apple touch icon",
+          "approved_by": "Alan Clark",
+          "approved_at": "2026-12-25",
+          "source": "https://bookbizzy.com/apple-touch-icon.png",
+          "source_release": "Sites v49; byte-for-byte matched active source f201ff2077ba9b8bb529515d83ee830ed1d92550"
+        }
+      },
+      "approved_at": "2026-12-25",
+      "approved_by": "Alan Clark",
+      "approval_reference": "Owner explicitly approved the existing logo and favicon for checksum registration and derived social sharing cards and PWA icons, 25 December 2026.",
+      "candidates": []
     },
     "warmecohome": {
       "status": "pending_assets",

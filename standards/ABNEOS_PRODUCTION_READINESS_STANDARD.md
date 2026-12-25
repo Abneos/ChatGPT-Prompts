@@ -62,6 +62,16 @@ Apply this gate to HighLevel and every optional provider adapter, including prev
 - Review scopes against the exact consuming API operations; remove excess privileges after verification and approval where continuity could be affected. Separate preview and production, enforce server-owned tenant mapping, validate negative cross-tenant access, and preserve unrelated connections (including messaging) without changing their credentials blindly.
 - Review provider rotation requirements and rotate at least every 90 days where supported, or earlier if provider guidance requires. Keep an auditable private record of completion, old-token retirement, tests, blockers and next review date. No raw credentials in reports, source, prompts, diagnostic output or public records.
 
+## Public brand assets and social metadata — mandatory BB3.0 release gate
+
+Extend SEO-01 and the existing Brand Identity and Website Excellence standards. This is an acceptance requirement, not permission to publish or introduce a new service.
+
+- Verify initial HTML for each shareable route: canonical URL, unique title and description, Open Graph and X metadata (matching image URL/alt, actual dimensions and MIME). Prefer 1200 × 630 PNG/JPEG for platform compatibility; use existing approved, relevant artwork and record any deliberate fallback. Never invent new marks or treat pending brand-registry assets as approved.
+- Verify favicon SVG/ICO, a square raster variant at least 48 px, Apple touch icon, and, where app installation is offered, manifest plus 192/512 px icons (actual dimensions; correct MIME); no claims of installability/offline use without testing.
+- On approved live marketing origins, fetch exact repository-owned intended-public icon/social-image URLs by GET and HEAD without authentication, including crawler user-agent checks. Require 200, correct MIME, actual file signature/dimensions and absence of unintended noindex directives. An HTML link or successful browser rendering alone is not evidence of crawler eligibility. Never remove robots restrictions for all images, tenant uploads, private hosts, auth/admin routes, API responses or errors; use exact asset allowlists and the existing publishing/hostname gate.
+- Protected preview remains authenticated and non-indexable. Test the production-host header branch using isolated fixtures; test actual private preview protection, then recheck actual public URLs after explicit production approval. Verify intended release, social platform previews where available, and report cache/recrawl limitations separately. Do not claim the favicon is displayed by Google merely because its HTTP response passes.
+- Record exact release, asset checksum/provenance, test evidence, rollback, approval and both QA gates in the existing brand evidence record. No duplicate infrastructure or added expenditure.
+
 ## Required triggers
 Run the audit:
 - before first production launch;
